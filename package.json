@@ -1,0 +1,16 @@
+{
+  "name": "dsh-model-groups",
+  "version": "0.1.0",
+  "description": "Platform and manufacturer grouped model picker for DeepSeek Harness",
+  "type": "module",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "exports": { ".": "./lib/index.js", "./client": "./lib/client.js", "./package.json": "./package.json" },
+  "files": ["lib", "tests", "cordis.patch.yml", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test tests/groups.test.mjs" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "model-picker"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": ["@deepseek-ai/dsh-client-runtime", "@deepseek-ai/dsh-client-ui-model-selection"] }
+  }
+}

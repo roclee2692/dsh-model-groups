@@ -21,7 +21,7 @@
 3. 核对 profile 的生效配置。当前 DSH 文档说明安装时可能自动启用 bundle；若尚未启用，仅采用以下**一种**方式：
    - 在 profile 的 `dsh.profile.bundles` 中加入 `dsh-model-groups`。
    - 将 [cordis.patch.yml](cordis.patch.yml) 的条目插入 profile patch。
-   
+
    不要同时启用两处，并保持内置模型选择插件开启。
 4. 启动该 profile，打开模型选择器，展开平台与厂商，选择模型后在宿主确认实际 provider/model。目录可见并不证明推理调用可用。
 5. 卸载时移除此扩展及手动加入的激活条目，再重启 profile，即可恢复内置选择器。扩展本身不需要处理宿主凭据。

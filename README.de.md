@@ -21,7 +21,7 @@ Ein sichtbarer Verzeichniseintrag beweist keinen erfolgreichen API-Aufruf. Nach 
 3. Prüfe die wirksame Profilkonfiguration. Die aktuelle DSH-Dokumentation beschreibt eine automatische Bundle-Aktivierung bei der Installation. Falls noch nicht aktiviert, verwende **genau einen** der folgenden Wege:
    - Ergänze `dsh-model-groups` in `dsh.profile.bundles` des Profils.
    - Füge den Eintrag aus [cordis.patch.yml](cordis.patch.yml) in den Profil-Patch ein.
-   
+
    Nicht beide Wege gleichzeitig verwenden. Das eingebaute Modellauswahl-Plugin muss aktiv bleiben.
 4. Starte das Profil, öffne den Modellwähler, klappe Plattform und Herstellergruppe auf und prüfe nach der Auswahl den tatsächlichen Provider und das Modell im Host. Sichtbarkeit allein bestätigt keinen Inferenzzugriff.
 5. Entferne zur Wiederherstellung des eingebauten Modellwählers die Erweiterung sowie etwaige manuelle Aktivierungseinträge und starte das Profil neu. Die Erweiterung selbst verarbeitet keine Zugangsdaten des Hosts.

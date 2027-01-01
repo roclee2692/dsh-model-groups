@@ -21,7 +21,7 @@ A visible directory entry does not prove an API call will work. Confirm the curr
 3. Check the profile's effective configuration. Current DSH documentation describes automatic bundle activation on installation. If not already activated, use **one** of these paths:
    - Add `dsh-model-groups` to the profile's `dsh.profile.bundles`.
    - Insert the entry from [cordis.patch.yml](cordis.patch.yml) into its profile patch.
-   
+
    Do not activate both paths. Leave the built-in model-selection plugin enabled.
 4. Start that profile, open the model picker, expand a platform and manufacturer group, and verify the resulting provider/model in the host after making a selection. A visible model does not certify inference access.
 5. To restore the built-in picker, remove this extension and any manual activation entry from the profile, then restart it. No host credentials are needed by this extension.

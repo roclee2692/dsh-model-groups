@@ -16,7 +16,7 @@ A visible directory entry does not prove an API call will work. Confirm the curr
 ## Installation and removal
 
 1. Start with a compatible DSH release and an isolated test profile. The historical integration target is **0.1.1-rc.2**, not an assurance of support for future versions.
-2. Install a pinned checkout or package into that profile using the DSH profile plugin mechanism. See the [upstream bundle and profile guide](https://github.com/deepseek-ai/DeepSeek-Harness/blob/master/docs/user/develop/basic/publish.md) for current installation syntax; check your installed DSH version for differences. The community listing is [dsh-model-groups (roclee2692)](https://awesome-dsh-plugin.com/p/roclee2692/dsh-model-groups/).
+2. Install a pinned checkout or package into that profile using the DSH profile plugin mechanism. See the [upstream bundle and profile guide](https://github.com/deepseek-ai/DeepSeek-Harness/blob/master/docs/user/develop/basic/publish.md) for current installation syntax; check your installed DSH version for differences. The community listing is [dsh-model-groups (contributor)](https://awesome-dsh-plugin.com/p/roclee2692/dsh-model-groups/).
    For example, current upstream syntax supports `dsh plugin --profile demo add github:roclee2692/dsh-model-groups#6ca692a48e7b5074398fa667fe558d09437f9cea`. Use only trusted plugin code; installation runs third-party code with host permissions. This command is an example, not a newly tested installation.
 3. Check the profile's effective configuration. Current DSH documentation describes automatic bundle activation on installation. If not already activated, use **one** of these paths:
    - Add `dsh-model-groups` to the profile's `dsh.profile.bundles`.

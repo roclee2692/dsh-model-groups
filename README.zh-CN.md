@@ -16,7 +16,7 @@
 ## 安装与卸载
 
 1. 使用兼容的 DSH 版本和独立测试 profile；历史集成目标为 **0.1.1-rc.2**，不能据此保证后续版本兼容性。
-2. 通过 DSH 的 profile 插件机制将固定版本的源码或包安装到该 profile。当前安装语法请参考 [上游 bundle/profile 指南](https://github.com/deepseek-ai/DeepSeek-Harness/blob/master/docs/user/develop/basic/publish.md)，并核对本地 DSH 版本差异。社区目录：[dsh-model-groups（contributor）](https://awesome-dsh-plugin.com/p/roclee2692/dsh-model-groups/)。
+2. 通过 DSH 的 profile 插件机制将固定版本的源码或包安装到该 profile。当前安装语法请参考 [上游 bundle/profile 指南](https://github.com/deepseek-ai/DeepSeek-Harness/blob/master/docs/user/develop/basic/publish.md)，并核对本地 DSH 版本差异。社区目录：[dsh-model-groups（roclee2692）](https://awesome-dsh-plugin.com/p/roclee2692/dsh-model-groups/)。
    例如当前上游语法支持 `dsh plugin --profile demo add github:roclee2692/dsh-model-groups#6ca692a48e7b5074398fa667fe558d09437f9cea`。仅安装可信的插件源码；第三方插件会以宿主权限运行。此命令为示例，本次未重新安装测试。
 3. 核对 profile 的生效配置。当前 DSH 文档说明安装时可能自动启用 bundle；若尚未启用，仅采用以下**一种**方式：
    - 在 profile 的 `dsh.profile.bundles` 中加入 `dsh-model-groups`。
